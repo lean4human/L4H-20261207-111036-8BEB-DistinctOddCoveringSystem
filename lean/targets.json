@@ -24,6 +24,30 @@
           "value": "肯定答案给出两两不同的奇模数覆盖全体整数的有限系统，否定答案则排除所有这种覆盖。"
         }
       },
+      "review": {
+        "boundary_cases": "An empty set of moduli fails at z = 0. The modulus one is explicitly excluded. Negative integers and zero must be covered, and distinct classes are allowed to cover the same integer.",
+        "correspondence": {
+          "conclusion": "Every integer belongs to at least one residue class from the chosen system. Unions may overlap. The admitted positive proposition asserts existence, so its negation rules out all such systems.",
+          "correspondence": "Ordering increasingly the elements of D recovers the paper’s list. Extending the finitely specified residues by zero off D gives the total function used in Lean, whose other values never affect coverage.",
+          "definitions": "Finite set membership enforces distinct moduli, and divisibility of z − a(d) in ℤ expresses congruence of the integer z to a(d) modulo the positive natural d.",
+          "hypotheses": "Every selected modulus is odd and greater than one. Residue representatives are arbitrary integers and the definition places no upper bound or squarefreeness requirement on the moduli.",
+          "reviewer": "site-review-L0KksyOQBeMFZ_kjO7B2cB6qk0k9t_c0POIdp1slVP8",
+          "scope": "The selected question is the last sentence of Erdős 1957, p. 295, item 14. The preceding separate question about arbitrary lower bounds is not part of this last existence question; squarefree and other restricted cases do not decide it.",
+          "source_statement": "The last question of item 14 on printed page 295 asks whether all moduli of a finite distinct covering system can be odd, referring to the coverage definition immediately above."
+        },
+        "dependencies": "Only Mathlib natural and integer arithmetic, finiteness via Finset, parity and divisibility occur in the target. No result about odd covering systems is assumed.",
+        "domains": "A finite set of natural moduli and an integer residue function are existential, chosen before the universally quantified integer z. For each z a modulus may be chosen from that same fixed finite set.",
+        "evidence": {
+          "audit_sha256": "a72366d02a88b59609b7094a477630a33dd4f2fc6055f1d93d329cddf0274e30",
+          "owner_pull_request": 1,
+          "proposal_sha256": "43ba29b24b7687ba1d207256424938150b0394d9608bc9eac0020b97519e8f89"
+        },
+        "nonvacuity": "For example D = {3} and a(3) = 0 satisfy the local modulus requirements. The resulting system covers zero and misses one, so the global coverage requirement is substantive.",
+        "preparer": "site-publication-d39dec42496a65ea8144d014027e7f4f5e5ff73b",
+        "reviewer": "site-review-L0KksyOQBeMFZ_kjO7B2cB6qk0k9t_c0POIdp1slVP8",
+        "source_sha256": "8de6ee247cdf05f8e89046c758c867fe6e5988a1b42d868be5757832c1e463cb",
+        "target_digest": "54fae221eec9923f7b42efd4ebc4f40d83f3e57b61012758404bb2e4ece94be2"
+      },
       "source": {
         "authors": [
           "Paul Erdős"
@@ -34,7 +58,7 @@
         "revision": "d39dec42496a65ea8144d014027e7f4f5e5ff73b",
         "sha256": "8de6ee247cdf05f8e89046c758c867fe6e5988a1b42d868be5757832c1e463cb"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "54fae221eec9923f7b42efd4ebc4f40d83f3e57b61012758404bb2e4ece94be2"
     }
   }

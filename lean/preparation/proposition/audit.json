@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "An empty set of moduli fails at z = 0. The modulus one is explicitly excluded. Negative integers and zero must be covered, and distinct classes are allowed to cover the same integer.",
+      "clause": "odd-cover",
+      "conclusion": "Every integer belongs to at least one residue class from the chosen system. Unions may overlap. The admitted positive proposition asserts existence, so its negation rules out all such systems.",
+      "definitions": "Finite set membership enforces distinct moduli, and divisibility of z − a(d) in ℤ expresses congruence of the integer z to a(d) modulo the positive natural d.",
+      "dependencies": "Only Mathlib natural and integer arithmetic, finiteness via Finset, parity and divisibility occur in the target. No result about odd covering systems is assumed.",
+      "hypotheses": "Every selected modulus is odd and greater than one. Residue representatives are arbitrary integers and the definition places no upper bound or squarefreeness requirement on the moduli.",
+      "nonvacuity": "For example D = {3} and a(3) = 0 satisfy the local modulus requirements. The resulting system covers zero and misses one, so the global coverage requirement is substantive.",
+      "quantifiers": "A finite set of natural moduli and an integer residue function are existential, chosen before the universally quantified integer z. For each z a modulus may be chosen from that same fixed finite set.",
+      "scope_and_credit": "The selected question is the last sentence of Erdős 1957, p. 295, item 14. The preceding separate question about arbitrary lower bounds is not part of this last existence question; squarefree and other restricted cases do not decide it.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "43ba29b24b7687ba1d207256424938150b0394d9608bc9eac0020b97519e8f89",
+  "repository": "lean4human/L4H-20261207-111036-8BEB-DistinctOddCoveringSystem",
+  "reviewer_operation": "site-review-L0KksyOQBeMFZ_kjO7B2cB6qk0k9t_c0POIdp1slVP8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "An independent reading of printed page 295, item 14, checked the last question against its preceding congruence definition, the frozen README and the Lean bytes. Increasing moduli are represented once each in a finite set, with a freely chosen integer residue per modulus. Divisibility is applied to every integer and only one covering congruence per integer is needed. There is no disjointness or squarefree restriction. Reordering, and extending the residue assignment outside the finite set, lose no witnesses in either direction.",
+  "source_digest": "8de6ee247cdf05f8e89046c758c867fe6e5988a1b42d868be5757832c1e463cb",
+  "target_id": "proposition"
+}
