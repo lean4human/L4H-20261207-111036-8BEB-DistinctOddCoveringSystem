@@ -9,5 +9,33 @@
   "harness_revision": "66556b0dfdcccd410e160362aab8b2c16217be07",
   "repository": "lean4human/L4H-20261207-111036-8BEB-DistinctOddCoveringSystem",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does there exist a finite system of congruences with pairwise distinct odd moduli greater than one, such that every integer satisfies at least one of the congruences?",
+          "title": "Can distinct odd moduli cover all integers?",
+          "value": "An affirmative result constructs a finite covering of the integers by distinct odd moduli. A negative result rules out every such covering."
+        },
+        "zh": {
+          "statement": "是否存在有限个同余式，其模数是两两不同且大于一的奇数，并使每个整数至少满足其中一个同余式？",
+          "title": "两两不同的奇数模数能否覆盖所有整数？",
+          "value": "肯定答案给出两两不同的奇模数覆盖全体整数的有限系统，否定答案则排除所有这种覆盖。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Some unsolved problems (1957), p. 295, item 14, final question.",
+        "path": "README.md",
+        "prior_credit": "Paul Erdős asks this question in item 14 of his 1957 paper. The Erdős Problems catalogue also credits Selfridge in the history of the question. The squarefree case is ruled out in the literature. The cited trureturing dossier records restricted results and explicitly leaves the general question open.",
+        "revision": "d39dec42496a65ea8144d014027e7f4f5e5ff73b",
+        "sha256": "8de6ee247cdf05f8e89046c758c867fe6e5988a1b42d868be5757832c1e463cb"
+      },
+      "state": "preparing",
+      "target_digest": "54fae221eec9923f7b42efd4ebc4f40d83f3e57b61012758404bb2e4ece94be2"
+    }
+  }
 }
